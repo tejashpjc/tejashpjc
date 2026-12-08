@@ -11,9 +11,8 @@
 
 <br clear="both">
 
-<h1 align="center">👋 Hello There 👋<br>🌟🎉 Welcome To My GitHub 🌟🎉<br>🖋 Full Stack Developer🖋</h1>
+<h1 align="center">👋 Hello There 👋<br>🌟🎉 Welcome To My GitHub 🌟🎉<br>🖋 AI SOFTWARE ENGINEER🖋</h1>
 <h2> Phone Number: +1 201-952-7631 <br></h2>
-<h2> Email: tejashpjc@gmail.com <br></h2>
 
 ###
 
@@ -26,7 +25,7 @@
 ###
 
 <p align="center"><h2><b><i> I am Tejash Patel, and I am a US Citizen.</i></b></h2><br></p>
-<p align="left"><h3> - I am Currently in the Job Market<br>- 🔭 I’m working as a Freelance Developer<br>- 📚 I'm currently learning Python and Swift for iOS <br>- ⚡ In my free time I code things that would impact the world in my eyes.</p><br>
+<p align="left"><h3> - I am Currently in the Job Market<br>- 🔭 I’m working as a AI Software Engineer <br>
 <p allign="center"><h2> 📧📞 Please feel free to email me or call me if there are any oppurtunities 📧📞<br></h2></p
 
 ###
@@ -71,7 +70,6 @@
 
 <br clear="both">
 
-<h3 align="left">🔥   My Stats :</h3>
 
 ###
 
